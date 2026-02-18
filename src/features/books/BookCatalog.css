@@ -1,0 +1,135 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.searchSection {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.searchSection h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.input, .inputSmall {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.input { flex: 1; min-width: 150px; }
+.inputSmall { width: 120px; }
+
+.input:focus, .inputSmall:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+}
+
+.btnSearch {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btnSearch:hover:not(:disabled) { background-color: #0056b3; }
+.btnSearch:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.btnReset {
+  padding: 10px 20px;
+  background-color: #eeeeee;
+  color: #444;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btnReset:hover { background-color: #e2e2e2; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+}
+
+.card h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+}
+
+.info {
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #28a745;
+  margin: 15px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.btnEdit, .btnDelete {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: all 0.2s;
+}
+
+.btnEdit { background-color: #fff; color: #007bff; border-color: #007bff; }
+.btnEdit:hover { background-color: #007bff; color: #fff; }
+
+.btnDelete { background-color: #fff; color: #dc3545; border-color: #dc3545; }
+.btnDelete:hover { background-color: #dc3545; color: #fff; }
